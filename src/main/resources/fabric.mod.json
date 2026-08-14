@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "fillreplace",
+	"version": "${version}",
+	"name": "Fill Replace",
+	"description": "Batch-replace filler items inside containers within a selection, supporting renamed target items.",
+	"authors": [
+		"chen_ermao"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.chens.fillreplace.FillReplaceMod"
+		],
+		"client": [
+			"com.chens.fillreplace.client.FillReplaceModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.8",
+		"minecraft": "~1.21.3",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
